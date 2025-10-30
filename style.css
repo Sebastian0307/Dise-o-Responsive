@@ -1,0 +1,671 @@
+@media screen and (max-width:300px) {
+  body {
+    background: #000;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0
+  }
+
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background: #000;
+    border-bottom: 1px solid rgba(255, 255, 255, .1);
+  }
+
+  .logo {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.1rem
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 0;
+    margin: 10px 0;
+    list-style: none
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: .9rem
+  }
+
+  .acciones-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 90%
+  }
+
+  .buscador {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 20px;
+    width: 90%
+  }
+
+  button {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all .22s ease
+  }
+
+  button:hover {
+    background: #e0b100;
+    color: #000;
+    border-color: #e0b100
+  }
+
+  .fondo {
+    background-image: url('pitti-horizontal-scaled.webp');
+    background-size: cover;
+    background-position: center;
+    padding: 60px 10px;
+    text-align: center;
+  }
+
+  .fondo h2 {
+    font-size: 1.4rem;
+    margin-bottom: 10px
+  }
+
+  main {
+    padding: 16px;
+    text-align: center
+  }
+
+  .titulomain {
+    font-size: 1.2rem;
+    color: #e0b100;
+    margin-bottom: 14px
+  }
+
+  .productos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px
+  }
+
+  .producto {
+    background: #111;
+    border-radius: 12px;
+    padding: 12px;
+    width: 92%
+  }
+
+  .producto img {
+    width: 100%;
+    border-radius: 10px;
+    height: 200px;
+    object-fit: cover
+  }
+
+  .producto h3 {
+    font-size: 1rem;
+    margin: 8px 0
+  }
+
+  .producto p {
+    color: #e0b100;
+    font-weight: 600
+  }
+}
+
+@media screen and (min-width:301px) and (max-width:600px) {
+  body {
+    background: #000;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0
+  }
+
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    background: #000;
+    border-bottom: 1px solid rgba(255, 255, 255, .1);
+  }
+
+  .logo {
+    font-size: 1.4rem;
+    color: #fff
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    list-style: none
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none
+  }
+
+  .acciones-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 90%
+  }
+
+  .buscador {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 20px;
+    width: 90%
+  }
+
+  button {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .2s
+  }
+
+  button:hover {
+    background: #e0b100;
+    color: #000;
+    border-color: #e0b100
+  }
+
+  .fondo {
+    background-image: url('Imagenes/pitti-horizontal-scaled.webp');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 90px 10px;
+  }
+
+  .fondo h2 {
+    font-size: 1.8rem;
+    margin-bottom: 12px
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .titulomain {
+    font-size: 1.4rem;
+    color: #e0b100;
+    margin-bottom: 18px
+  }
+
+  .productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+  }
+
+  .producto {
+    background: #111;
+    border-radius: 14px;
+    padding: 16px;
+    width: 44%;
+    max-width: 250px
+  }
+
+  .producto img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px
+  }
+
+  .producto h3 {
+    font-size: 1.05rem;
+    margin: 10px 0
+  }
+
+  .producto p {
+    color: #e0b100;
+    font-weight: 600
+  }
+}
+
+@media screen and (min-width:601px) and (max-width:900px) {
+  body {
+    background: #000;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: #000;
+    border-bottom: 1px solid rgba(255, 255, 255, .1);
+  }
+
+  .logo {
+    font-size: 1.6rem;
+    color: #fff;
+    margin-bottom: 12px;
+  }
+
+  nav ul {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-rows: repeat(2, auto);
+    justify-content: center;
+    align-items: center;
+    gap: 12px 60px;
+    padding: 0;
+    list-style: none;
+    margin: 0;
+  }
+
+  nav li {
+    text-align: center;
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+  }
+
+  .acciones-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 90%;
+    margin-top: 15px;
+    flex-wrap: wrap;
+  }
+
+  .buscador {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 20px;
+    width: 55%;
+    text-align: center;
+  }
+
+  button {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .2s;
+  }
+
+  button:hover {
+    background: #e0b100;
+    color: #000;
+    border-color: #e0b100;
+  }
+
+  .fondo {
+    width: 100%;
+    background-image: url('pitti-horizontal-scaled.webp');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 90px 20px;
+  }
+
+  .fondo h2 {
+    font-size: 2.2rem;
+    margin-bottom: 14px;
+    color: #fff;
+  }
+
+  main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+    text-align: center;
+  }
+
+  .titulomain {
+    font-size: 1.6rem;
+    color: #e0b100;
+    margin-bottom: 25px;
+  }
+
+  .productos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* 🔥 Dos productos visibles */
+    gap: 25px;
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .producto {
+    background: #111;
+    border-radius: 14px;
+    padding: 16px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .producto img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  .producto h3 {
+    font-size: 1.1rem;
+    margin: 10px 0;
+  }
+
+  .producto p {
+    color: #e0b100;
+    font-weight: 600;
+  }
+}
+
+
+@media screen and (min-width:901px) and (max-width:1200px) {
+  body {
+    background: #000;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 60px;
+    background: #000;
+    border-bottom: 2px solid rgba(255, 255, 255, .06);
+  }
+
+  .logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff
+  }
+
+  nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none
+  }
+
+  .acciones-header {
+    display: flex;
+    gap: 14px;
+    align-items: center
+  }
+
+  .buscador {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 22px;
+    width: 220px
+  }
+
+  button {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 10px 18px;
+    border-radius: 12px;
+    cursor: pointer
+  }
+
+  button:hover {
+    background: #e0b100;
+    color: #000;
+    border-color: #e0b100
+  }
+
+  .fondo {
+    background-image: url('Imagenes/pitti-horizontal-scaled.webp');
+    background-size: cover;
+    background-position: center;
+    padding: 140px 20px;
+    text-align: center;
+    box-shadow: inset 0 0 120px rgba(0, 0, 0, .6);
+  }
+
+  .fondo h2 {
+    font-size: 2.8rem;
+    margin-bottom: 18px
+  }
+
+  main {
+    padding: 40px 60px;
+    text-align: center
+  }
+
+  .titulomain {
+    font-size: 2rem;
+    color: #e0b100;
+    margin-bottom: 30px
+  }
+
+  .productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px
+  }
+
+  .producto {
+    background: #111;
+    border-radius: 16px;
+    padding: 20px;
+    width: 260px
+  }
+
+  .producto img {
+    width: 250px;
+    height: 350px;
+    border-radius: 12px;
+    object-fit: cover
+  }
+
+  .producto h3 {
+    font-size: 1.1rem;
+    margin: 12px 0
+  }
+
+  .producto p {
+    color: #e0b100;
+    font-weight: 700
+  }
+}
+
+@media screen and (min-width:1201px) {
+  body {
+    background: #000;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 100px;
+    background: #000;
+    border-bottom: 2px solid rgba(255, 255, 255, .06);
+  }
+
+  .logo {
+    font-size: 2.4rem;
+    color: #fff
+  }
+
+  nav ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none
+  }
+
+  .acciones-header {
+    display: flex;
+    gap: 18px
+  }
+
+  .buscador {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 26px;
+    width: 260px
+  }
+
+  button {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 12px 20px;
+    border-radius: 14px;
+    cursor: pointer
+  }
+
+  button:hover {
+    background: #e0b100;
+    color: #000;
+    border-color: #e0b100
+  }
+
+  .fondo {
+    background-image: url('Imagenes/pitti-horizontal-scaled.webp');
+    background-size: cover;
+    background-position: center;
+    padding: 180px 40px;
+    text-align: center;
+  }
+
+  .fondo h2 {
+    font-size: 3.2rem;
+    margin-bottom: 20px
+  }
+
+  main {
+    padding: 60px 140px;
+    text-align: center
+  }
+
+  .titulomain {
+    font-size: 2.2rem;
+    color: #e0b100;
+    margin-bottom: 36px
+  }
+
+  .productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px
+  }
+
+  .producto {
+    background: #111;
+    border-radius: 18px;
+    padding: 24px;
+    width: 300px
+  }
+
+  .producto img {
+    width: 100%;
+    height: 370px;
+    border-radius: 14px;
+    object-fit: cover
+  }
+
+  .producto h3 {
+    font-size: 1.2rem;
+    margin: 14px 0
+  }
+
+  .producto p {
+    color: #e0b100;
+    font-weight: 700
+  }
+}
